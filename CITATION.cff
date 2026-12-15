@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper listed under preferred-citation."
+title: "optimal-input-location-modal-identification-eurodyn2017"
+type: software
+authors:
+  - family-names: "Jana"
+    given-names: "Debasish"
+  - family-names: "Prajapat"
+    given-names: "Kanta"
+  - family-names: "Mukhopadhyay"
+    given-names: "Suparno"
+  - family-names: "Ray Chaudhuri"
+    given-names: "Samit"
+license: MIT
+repository-code: "https://github.com/djdebasish93/optimal-input-location-modal-identification-eurodyn2017"
+preferred-citation:
+  type: article
+  title: "Optimal Input Location for Modal Identification"
+  authors:
+    - family-names: "Jana"
+      given-names: "Debasish"
+    - family-names: "Prajapat"
+      given-names: "Kanta"
+    - family-names: "Mukhopadhyay"
+      given-names: "Suparno"
+    - family-names: "Ray Chaudhuri"
+      given-names: "Samit"
+  journal: "Procedia Engineering"
+  volume: "199"
+  start: "990"
+  end: "995"
+  year: 2017
+  doi: "10.1016/j.proeng.2017.09.228"
