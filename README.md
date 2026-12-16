@@ -48,13 +48,19 @@ All code is MATLAB.
 
 No measured data are needed; responses are simulated by the scripts. `1_shear_building/BernalModeCombined/DLV_final.m` reads an Excel sheet of identified results (`ForceAllDof.xlsx`) written from the simulations.
 
+The measured laboratory truss data (raw acceleration records, processed results and a sketch of the setup) are archived on Zenodo:
+
+> **Dataset DOI: [10.5281/zenodo.25267731](https://doi.org/10.5281/zenodo.25267731)**
+
+If you use the data, please cite both the paper and the dataset.
+
 ## Third-party code
 
 - `optrealms.m` converts complex mode shapes to their most-real form. It is a 25-line utility signed only "HL, 2010" whose source we could not trace, so it is not redistributed here. The ERA identification scripts call it; please contact the authors for a copy.
 
 ## Notes
 
-This is research code released as it was used for the paper. It has been organized, but not rewritten. The damage-locating-vector analysis follows the method of D. Bernal. Some plotting scripts load intermediate results (`HH_Fisher.mat`, `Version2.mat`) whose `save` lines are commented out in the analysis scripts. The damage-localization study on the laboratory truss is not included: it needs the experimental measurements and finite-element routines from a textbook (P. I. Kattan, *MATLAB Guide to Finite Elements*).
+This is research code released as it was used for the paper. It has been organized, but not rewritten. The damage-locating-vector analysis follows the method of D. Bernal. Some plotting scripts load intermediate results (`HH_Fisher.mat`, `Version2.mat`) whose `save` lines are commented out in the analysis scripts. The damage-localization study on the laboratory truss is not included: it needs the experimental measurements (on Zenodo, see Data) and finite-element routines from a textbook (P. I. Kattan, *MATLAB Guide to Finite Elements*).
 
 ## License
 
